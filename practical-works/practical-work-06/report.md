@@ -8,7 +8,7 @@
 
 ## 1. Ссылка и визуализация прототипа
 * **Ссылка на работающий прототип:** https://hurtresolve.github.io/viva-la-dev-project/practical-works/practical-work-06/src/index.html
-* **Исходные файлы прототипа:** размещены в директории `practical-work-06/src/` (`index.html`, `style.css`).
+* **Исходные файлы прототипа:** размещены в директории practical-work-06/src/ (index.html, style.css).
 * **Скриншоты экранов:** размещены в директории `practical-work-06/assets/`:
   * `assets/settings.png` — Экран настроек питания (`#settings`)
   ![Экран настроек питания](assets/settings.png)
