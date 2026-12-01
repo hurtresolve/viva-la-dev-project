@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    color: #222;
+    margin: 0;
+}
+header {
+    background-color: #477a48;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    font-size: 24px;
+}
+nav {
+    background-color: #e0e9df;
+    padding: 14px;
+    text-align: center;
+}
+nav a {
+    margin: 0 10px;
+}
+main {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+h1 { font-size: 26px; }
+h2 { font-size: 19px; }
+a { color: #356537; }
+.card {
+    border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px 0;
+}
+label {
+    display: block;
+    margin: 12px 0 5px;
+}
+input, select {
+    padding: 7px;
+    font-size: 15px;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 5px 5px 5px 0;
+    background-color: #e8eee7;
+    border: 1px solid #a9bca7;
+    text-decoration: none;
+}
+.primary {
+    background-color: #477a48;
+    color: white;
+}
+.btn:hover { background-color: #c9dbc6; color: #222; }
+.muted { color: #666; }
+.stats div { margin: 5px 0; }
+.screen { display: none; }
+#settings { display: block; }
+.screen:target { display: block; }
+main:has(.screen:target) #settings:not(:target) { display: none; }

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Рацион — подбор питания
+  </title>
+  <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+  <header>
+   Сервис по подбору питания
+  </header>
+  <nav>
+   <a href="#day">
+    Меню
+   </a>
+   <a href="#recipes">
+    Рецепты
+   </a>
+   <a href="#shopping">
+    Покупки
+   </a>
+   <a href="#settings">
+    Настройки
+   </a>
+  </nav>
+  <main>
+   <section class="screen" id="settings">
+    <h1>
+     Настройки питания
+    </h1>
+    <p class="muted">
+     Укажите свои предпочтения
+    </p>
+    <div class="card">
+     <h2>
+      Ваши предпочтения
+     </h2>
+     <label>
+      Цель питания
+     </label>
+     <select>
+      <option>
+       Поддержание веса
+      </option>
+      <option>
+       Снижение веса
+      </option>
+      <option>
+       Набор массы
+      </option>
+     </select>
+     <label>
+      Исключить продукты
+     </label>
+     <input placeholder="Например, арахис, грибы"/>
+     <label>
+      Бюджет на день, ₽
+     </label>
+     <input min="0" type="number" value="700"/>
+     <p class="muted">
+      Стоимость рассчитывается примерно
+     </p>
+     <a class="btn primary" href="#day">
+      Составить меню
+     </a>
+    </div>
+   </section>
+   <section class="screen" id="day">
+    <h1>
+     Меню на день
+    </h1>
+    <p class="muted">
+     18 ноября · пример рациона
+    </p>
+    <div class="tabs">
+     <a class="btn" href="#day">
+      День
+     </a>
+     <a class="btn" href="#week">
+      Неделя
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Завтрак
+     </h2>
+     <b>
+      Овсяная каша с бананом
+     </b>
+     <p class="muted">
+      15 мин · 350 ккал
+     </p>
+     <div class="row">
+      <a class="btn" href="#recipe">
+       Рецепт
+      </a>
+      <a class="btn" href="#replace">
+       Заменить
+      </a>
+     </div>
+    </div>
+    <div class="card">
+     <h2>
+      Обед
+     </h2>
+     <b>
+      Курица с рисом
+     </b>
+     <p class="muted">
+      30 мин · 650 ккал
+     </p>
+     <div class="row">
+      <a class="btn" href="#recipe">
+       Рецепт
+      </a>
+      <a class="btn" href="#replace">
+       Заменить
+      </a>
+     </div>
+    </div>
+    <div class="card">
+     <h2>
+      Ужин
+     </h2>
+     <b>
+      Рыба с картофелем
+     </b>
+     <p class="muted">
+      35 мин · 600 ккал
+     </p>
+     <div class="row">
+      <a class="btn" href="#recipe">
+       Рецепт
+      </a>
+      <a class="btn" href="#replace">
+       Заменить
+      </a>
+     </div>
+    </div>
+    <div class="card">
+     <h2>
+      Итого за день
+     </h2>
+     <div class="stats">
+      <div>
+       1600 ккал
+      </div>
+      <div>
+       100 г Белки
+      </div>
+      <div>
+       56 г Жиры
+      </div>
+      <div>
+       174 г Углеводы
+      </div>
+     </div>
+     <p>
+      Примерная стоимость: 620 ₽
+     </p>
+    </div>
+    <a class="btn primary" href="#shopping">
+     Покупки на этот день
+    </a>
+   </section>
+   <section class="screen" id="week">
+    <h1>
+     Меню на неделю
+    </h1>
+    <div class="tabs">
+     <a class="btn" href="#day">
+      День
+     </a>
+     <a class="btn" href="#week">
+      Неделя
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Пн, 18 ноября
+     </h2>
+     <p>
+      Овсянка / Курица / Рыба
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Вт, 19 ноября
+     </h2>
+     <p>
+      Омлет / Суп / Индейка
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Ср, 20 ноября
+     </h2>
+     <p>
+      Каша / Рис / Рыба
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Чт, 21 ноября
+     </h2>
+     <p>
+      Творог / Курица / Овощи
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Пт, 22 ноября
+     </h2>
+     <p>
+      Омлет / Гречка / Рыба
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Сб, 23 ноября
+     </h2>
+     <p>
+      Каша / Суп / Индейка
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <div class="card">
+     <h2>
+      Вс, 24 ноября
+     </h2>
+     <p>
+      Творог / Рис / Курица
+     </p>
+     <a class="btn" href="#day">
+      Открыть пример дня
+     </a>
+    </div>
+    <a class="btn primary" href="#shopping">
+     Список покупок
+    </a>
+   </section>
+   <section class="screen" id="replace">
+    <h1>
+     Замена блюда
+    </h1>
+    <p>
+     Вместо овсяной каши
+    </p>
+    <label class="card choice">
+     <input checked="" name="meal" type="radio"/>
+     Омлет с овощами · 350 ккал · 80 ₽
+    </label>
+    <label class="card choice">
+     <input name="meal" type="radio"/>
+     Творог с фруктами · 310 ккал · 90 ₽
+    </label>
+    <a class="btn primary" href="#changed">
+     Подтвердить замену
+    </a>
+    <a class="btn" href="#day">
+     Назад без замены
+    </a>
+   </section>
+   <section class="screen" id="changed">
+    <h1>
+     Меню после замены
+    </h1>
+    <div class="card">
+     <h2>
+      Завтрак
+     </h2>
+     Омлет с овощами · 350 ккал
+    </div>
+    <div class="card">
+     <h2>
+      Обед
+     </h2>
+     Курица с рисом
+    </div>
+    <div class="card">
+     <h2>
+      Ужин
+     </h2>
+     Рыба с картофелем
+    </div>
+    <p class="muted">
+     Демонстрационный вариант замены.
+    </p>
+    <a class="btn" href="#day">
+     К меню
+    </a>
+   </section>
+   <section class="screen" id="shopping">
+    <h1>
+     Список покупок
+    </h1>
+    <label>
+     Период
+    </label>
+    <select>
+     <option>
+      18 ноября
+     </option>
+     <option>
+      18–24 ноября
+     </option>
+    </select>
+    <div class="card">
+     <h2>
+      Продукты
+     </h2>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Овсяные хлопья — 50 г
+      </span>
+     </label>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Молоко — 150 мл
+      </span>
+     </label>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Банан — 80 г
+      </span>
+     </label>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Куриное филе — 200 г
+      </span>
+     </label>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Рис — 100 г
+      </span>
+     </label>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Рыба — 180 г
+      </span>
+     </label>
+     <label class="check">
+      <input type="checkbox"/>
+      <span>
+       Картофель — 200 г
+      </span>
+     </label>
+    </div>
+    <p class="muted">
+     Пример списка по дневному меню.
+    </p>
+   </section>
+   <section class="screen" id="recipes">
+    <h1>
+     Каталог рецептов
+    </h1>
+    <p class="muted">
+     Выберите категорию
+    </p>
+    <details class="card" open="">
+     <summary>
+      <b>
+       Завтрак
+      </b>
+     </summary>
+     <p>
+      Овсяная каша с бананом · 15 мин · 350 ккал
+     </p>
+     <a class="btn" href="#recipe">
+      Открыть пример рецепта
+     </a>
+    </details>
+    <details class="card" open="">
+     <summary>
+      <b>
+       Обед
+      </b>
+     </summary>
+     <p>
+      Курица с рисом · 30 мин · 650 ккал
+     </p>
+     <a class="btn" href="#recipe">
+      Открыть пример рецепта
+     </a>
+    </details>
+    <details class="card" open="">
+     <summary>
+      <b>
+       Ужин
+      </b>
+     </summary>
+     <p>
+      Рыба с картофелем · 35 мин · 600 ккал
+     </p>
+     <a class="btn" href="#recipe">
+      Открыть пример рецепта
+     </a>
+    </details>
+   </section>
+   <section class="screen" id="recipe">
+    <h1>
+     Овсяная каша с бананом
+    </h1>
+    <a class="btn" href="#recipes">
+     Назад к рецептам
+    </a>
+    <div class="card">
+     <h2>
+      15 минут · 350 ккал
+     </h2>
+     <label>
+      Количество порций
+     </label>
+     <input min="1" type="number" value="1"/>
+     <h2>
+      Ингредиенты на одну порцию
+     </h2>
+     <p>
+      Овсяные хлопья — 50 г
+      <br/>
+      Молоко — 150 мл
+      <br/>
+      Банан — 80 г
+     </p>
+     <h2>
+      Приготовление
+     </h2>
+     <p>
+      Сварите хлопья в молоке. Нарежьте банан и добавьте в кашу.
+     </p>
+    </div>
+    <a class="btn primary" href="#day">
+     К меню
+    </a>
+   </section>
+  </main>
+ </body>
+</html>
