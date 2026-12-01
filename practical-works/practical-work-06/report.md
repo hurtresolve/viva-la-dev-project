@@ -10,12 +10,12 @@
 * **Ссылка на работающий прототип:** `[Вставьте ссылку на GitHub Pages или локальный запуск index.html]`
 * **Исходные файлы прототипа:** размещены в директории `practical-work-06/src/` (`index.html`, `style.css`).
 * **Скриншоты экранов:** размещены в директории `practical-work-06/assets/`:
-  * `assets/01-settings.png` — Экран настроек питания (`#settings`)
-  * `assets/02-day-menu.png` — Экран меню на день (`#day`)
-  * `assets/03-week-menu.png` — Экран меню на неделю (`#week`)
-  * `assets/04-replace-meal.png` — Экран замены блюда (`#replace`) и результат (`#changed`)
-  * `assets/05-shopping-list.png` — Экран списка покупок (`#shopping`)
-  * `assets/06-recipes.png` — Каталог рецептов (`#recipes`) и карточка блюда (`#recipe`)
+  * `assets/settings` — Экран настроек питания (`#settings`)
+  * `assets/.png` — Экран меню на день (`#day`)
+  * `assets/.png` — Экран меню на неделю (`#week`)
+  * `assets/.png` — Экран замены блюда (`#replace`) и результат (`#changed`)
+  * `assets/.png` — Экран списка покупок (`#shopping`)
+  * `assets/.png` — Каталог рецептов (`#recipes`) и карточка блюда (`#recipe`)
 
 ---
 
