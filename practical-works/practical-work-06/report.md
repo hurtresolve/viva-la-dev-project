@@ -12,15 +12,15 @@
 * **Скриншоты экранов:** размещены в директории `practical-work-06/assets/`:
   * `assets/settings.png` — Экран настроек питания (`#settings`)
   ![Экран настроек питания](assets/settings.png)
-  * `assets/.png` — Экран меню на день (`#day`)
+  * `assets/menu_day.png` — Экран меню на день (`#day`)
   ![Экран меню на день](assets/menu_day.png)
-  * `assets/.png` — Экран меню на неделю (`#week`)
+  * `assets/menu_week.png` — Экран меню на неделю (`#week`)
   ![Экран меню на неделю](assets/menu_week.png)
-  * `assets/.png` — Экран замены блюда (`#replace`) и результат (`#changed`)
+  * `assets/zamena.png` — Экран замены блюда (`#replace`) и результат (`#changed`)
   ![Экран замены блюда](assets/zamena.png)
-  * `assets/.png` — Экран списка покупок (`#shopping`)
+  * `assets/pokupki_spis.png` — Экран списка покупок (`#shopping`)
   ![Экран списка покупок](assets/pokupki_spis.png)
-  * `assets/.png` — Каталог рецептов (`#recipes`)
+  * `assets/katalog_recipe.png` — Каталог рецептов (`#recipes`)
   ![Каталог рецептов и карточка блюда](assets/katalog_recipe.png)
 
 ---
