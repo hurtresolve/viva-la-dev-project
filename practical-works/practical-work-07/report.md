@@ -38,7 +38,7 @@
 ![Настройки до](assets/settings_before.png)	![Настройки после](assets/settings_after.png)
 ![Покупки до](assets/shopping_before.png)	![Покупки после](assets/shopping_after.png)
 ![Рецепт обеда до](assets/recype_before.png)	![Рецепт обеда после](assets/recype_after.png)
-Мобильный экран (assets/mobile.png)
+![Мобильный экран](assets/mobile.png)
 Обновлённый прототип https://hurtresolve.github.io/viva-la-dev-project/practical-works/practical-work-07/src/index.html
 5. Вывод
 В ходе технической проверки обнаружены недостатки навигации и отдельных пользовательских сценариев. После доработки ссылки ведут к соответствующим рецептам, выбор альтернативного завтрака отображается правильно, а список покупок стал нагляднее. Для завершения работы необходимо получить обратную связь сокурсников и при необходимости внести дополнительные изменения.
