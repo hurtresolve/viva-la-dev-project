@@ -32,11 +32,11 @@
 Улучшено отображение полей и кнопок на телефоне.
 Сохранены исходное оформление и технология HTML + CSS. Автоматический подбор рациона, пересчёт порций и полноценный расчёт покупок пока не реализованы.
 4. Сравнение до и после
-| До |	После |
-| :--- | ---: |
-|![Настройки до](assets/settings_before.png) |	![Настройки после](assets/settings_after.png) |
-| ![Покупки до](assets/shopping_before.png)	| ![Покупки после](assets/shopping_after.png) |
-| ![Рецепт обеда до](assets/recype_before.png) | ![Рецепт обеда после](assets/recype_after.png) |
+До | После 
+*Настройки до
+![Настройки до](assets/settings_before.png) ![Настройки после](assets/settings_after.png)
+![Покупки до](assets/shopping_before.png) ![Покупки после](assets/shopping_after.png)
+![Рецепт обеда до](assets/recype_before.png) ![Рецепт обеда после](assets/recype_after.png)
 ![Мобильный экран](assets/mobile.png)
 Обновлённый прототип https://hurtresolve.github.io/viva-la-dev-project/practical-works/practical-work-07/src/index.html
 5. Вывод
