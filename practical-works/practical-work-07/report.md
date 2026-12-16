@@ -31,15 +31,18 @@
 Добавлены пояснения о демонстрационном меню, недельном плане и списке покупок.
 Улучшено отображение полей и кнопок на телефоне.
 Сохранены исходное оформление и технология HTML + CSS. Автоматический подбор рациона, пересчёт порций и полноценный расчёт покупок пока не реализованы.
+
 4. Сравнение до и после
+
 | До | После |
 | :---: | :---: |
-| **Настройки**<br>![Настройки до](assets/settings_before.png) | **Настройки**<br>![Настройки после](assets/settings_after.png) |
-| **Покупки**<br>![Покупки до](assets/shopping_before.png) | **Покупки**<br>![Покупки после](assets/shopping_after.png) |
-| **Рецепт обеда**<br>![Рецепт обеда до](assets/recype_before.png) | **Рецепт обеда**<br>![Рецепт обеда после](assets/recype_after.png) |
+| **Настройки**<br><img src="assets/settings_before.png" width="350"> | **Настройки**<br><img src="assets/settings_after.png" width="350"> |
+| **Покупки**<br><img src="assets/shopping_before.png" width="350"> | **Покупки**<br><img src="assets/shopping_after.png" width="350"> |
+| **Рецепт обеда**<br><img src="assets/recype_before.png" width="350"> | **Рецепт обеда**<br><img src="assets/recype_after.png" width="350"> |
 
 **Мобильный экран:**
-![Мобильный экран](assets/mobile.png)
+
+<img src="assets/mobile.png" width="250">
 
 Обновлённый прототип: https://hurtresolve.github.io/viva-la-dev-project/practical-works/practical-work-07/src/index.html
 5. Вывод
